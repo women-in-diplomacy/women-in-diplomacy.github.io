@@ -1,0 +1,22 @@
+name: ИИ-агент, ежедневный мониторинг
+on:
+  schedule: [{cron: "0 3 * * *"}]   # каждый день в 08:00 по Алматы
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: agent
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm ci
+      - run: node agent/agent.mjs
+      - name: Сохранить таблицу
+        run: |
+          git config user.name "news-agent"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json
+          git diff --cached --quiet || (git commit -m "Агент: обновление таблицы новостей" && git pull --rebase && git push)

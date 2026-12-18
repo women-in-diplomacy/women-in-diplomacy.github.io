@@ -1,0 +1,1 @@
+{"name":"women-in-diplomacy","private":true,"type":"module","scripts":{"agent":"node agent/agent.mjs","kb":"node agent/agent.mjs --kb","build":"python -X utf8 src/build.py"},"dependencies":{"@huggingface/transformers":"3.7.1"}}
