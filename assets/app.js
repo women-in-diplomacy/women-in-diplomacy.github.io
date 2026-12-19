@@ -180,10 +180,11 @@ function loadModel() {
   })();
   return loading;
 }
+const loadKb = async () => { kb ||= await fetch('data/kb.json').then(r => r.json()); };
 async function openChat() {
   chat.hidden = false; askBtn.hidden = true; $('#bot-q').focus();
-  if (kb) return;
-  try { kb = await fetch('data/kb.json').then(r => r.json()); } catch { say('База знаний не загрузилась. Проверьте интернет и откройте чат ещё раз.'); return; }
+  if (log.childElementCount) return;
+  try { await loadKb(); } catch { say('База знаний не загрузилась. Проверьте интернет и откройте чат ещё раз.'); return; }
   say('Здравствуйте! Я Айым, ИИ-консультант проекта. Спросите о зарплатах, занятости или карьере женщин в дипломатии. Отвечаю только по источникам сайта.');
   if (matchMedia('(max-width:720px)').matches || navigator.connection?.saveData) { const b = $('#smart'); b.hidden = false; b.onclick = () => { b.hidden = true; loadModel(); }; }
   else loadModel();
@@ -198,14 +199,17 @@ async function answer(text) {
     score = vec.map((list, i) => Math.max(...list.map(u => u.reduce((s, x, j) => s + x * v[j], 0))) + kw[i] * .06); ok = .87;
   }
   const i = score.indexOf(Math.max(...score));
-  if (!(score[i] >= ok) || kb[i].off) return { a: 'В материалах сайта нет ответа на этот вопрос, а выдумывать я не буду. Спросите о зарплатах, отраслях, женщинах-послах, причинах разрыва или о том, как сделан сайт.' };
-  return kb[i];
+  return score[i] >= ok ? kb[i] : kb.find(k => k.off);
 }
 async function send(t) {
   t = t.trim().slice(0, 300); if (!t || !kb) return;
   say(t, true); const m = say('Ищу в источниках…'), r = await answer(t); m.remove();
   say(r.a, false, r.link ? [['Открыть раздел', r.link], ...(r.src || []).map(n => [`Источник ${n}`, `about.html#src-${n}`])] : null);
 }
+// связь с говорящим аватаром (assets/avatar.js)
+window.askAiym = async t => { await loadKb(); const r = await answer(t); return { id: r.off ? 'no' : kb.indexOf(r), text: r.a, link: r.link }; };
+window.musicPause = () => audio.pause();
+$('#avatar')?.addEventListener('pointerdown', () => { if (!matchMedia('(max-width:720px)').matches && !navigator.connection?.saveData) loadModel(); }, { once: true });
 askBtn.onclick = openChat; $$('[data-chat]').forEach(b => { b.onclick = openChat; }); $('#bot-x').onclick = closeChat;
 chat.addEventListener('keydown', e => { if (e.key === 'Escape') closeChat(); });
 $('.chat form').onsubmit = e => { e.preventDefault(); const i = $('#bot-q'); send(i.value); i.value = ''; };

@@ -1,15 +1,52 @@
 <!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Женщины в дипломатии: гендерные различия на рынке труда</title><meta name="description" content="Интерактивное исследование гендерных различий на рынке труда Казахстана на примере дипломатической службы."><meta property="og:title" content="Женщины в дипломатии: гендерные различия на рынке труда"><meta property="og:description" content="Интерактивное исследование гендерных различий на рынке труда Казахстана на примере дипломатической службы."><meta property="og:image" content="https://women-in-diplomacy.github.io/assets/img/poster.webp"><meta name="theme-color" content="#16233F">
-<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml"><link rel="preload" href="assets/fonts/geologica-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/style.css"></head><body>
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml"><link rel="preload" href="assets/fonts/geologica-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/avatar.css"></head><body>
 <a class="skip" href="#main">К содержанию</a>
 <header class="bar"><a class="logo" href="index.html"><svg viewBox="0 0 34 24" aria-hidden="true"><ellipse cx="17" cy="12" rx="9" ry="5" fill="#8FA5CF"/><g fill="#8FA5CF"><rect x="3" y="10" width="4" height="4" rx="1"/><rect x="27" y="10" width="4" height="4" rx="1"/><rect x="9" y="1" width="4" height="4" rx="1"/><rect x="9" y="19" width="4" height="4" rx="1"/><rect x="21" y="19" width="4" height="4" rx="1"/></g><rect x="21" y="1" width="4" height="4" rx="1" fill="#FF6A3D"/></svg>Женщины в дипломатии</a><nav class="nav" id="nav" aria-label="Страницы сайта"><a href="index.html" aria-current=page>Главная</a><a href="market.html">Рынок труда</a><a href="diplomacy.html">Дипломатия</a><a href="media.html">Медиа</a><a href="agent.html">ИИ-агент</a><a href="about.html">О проекте</a></nav>
 <div class="sound"><button class="icon" id="music" type="button" aria-pressed="false" aria-label="Включить музыку" title="Включить музыку"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></button><input id="volume" type="range" min="0" max="1" step="0.05" aria-label="Громкость музыки"></div>
 <button class="icon burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></header><div class="progress" aria-hidden="true"></div>
 <div class="hero"><img src="assets/img/hero.webp" width="1536" height="1024" alt="Иллюстрация: одна женщина-дипломат сидит за длинным столом переговоров среди пустых кресел" fetchpriority="high">
 <div class="txt"><div class="wrap"><div class="box"><h1>Женщины в дипломатии</h1><p>Почему женщин много на рынке труда и почти нет среди послов. Исследование гендерных различий на примере дипломатии Казахстана.</p>
-<div class="row"><a class="btn" href="diplomacy.html">Перейти к дипломатии</a><button class="btn ghost" type="button" data-music>Включить музыку</button></div></div></div></div></div>
-<div class="wrap shell"><nav class="rail" aria-label="Разделы страницы"><p>На этой странице</p><ol><li><a href="#seats">Стол послов</a></li><li><a href="#facts">Три факта</a></li><li><a href="#parts">Что на сайте</a></li><li><a href="#goal">Цель проекта</a></li></ol></nav><main id="main"><section id="seats"><h2>63 посольских кресла, женщины занимают два</h2>
+<div class="row"><a class="btn" href="diplomacy.html">Перейти к дипломатии</a><a class="btn ghost" href="#avatar">Поговорить с Айым</a></div></div></div></div></div>
+<div class="wrap shell"><nav class="rail" aria-label="Разделы страницы"><p>На этой странице</p><ol><li><a href="#avatar">Разговор с Айым</a></li><li><a href="#seats">Стол послов</a></li><li><a href="#facts">Три факта</a></li><li><a href="#parts">Что на сайте</a></li><li><a href="#goal">Цель проекта</a></li></ol></nav><main id="main"><!-- ИИ-аватар Айым (пункт 8). Пути к assets считаются от корня сайта -->
+<section id="avatar" class="aiym" aria-labelledby="aiym-title" data-state="idle">
+  <h2 id="aiym-title">Поговорите с Айым голосом</h2>
+  <p class="aiym-lead">ИИ-аватар слушает вопрос, отвечает вслух и снова слушает. Ответы взяты только из материалов проекта.</p>
+
+  <!-- 4 кадра одного размера лежат друг на друге, CSS показывает нужный -->
+  <div class="aiym-face" data-mouth="closed" role="img" aria-label="Нарисованная девушка-консультант Айым">
+    <img class="m-closed" src="assets/img/avatar-closed.webp" width="900" height="900" alt="" decoding="async">
+    <img class="m-mid"    src="assets/img/avatar-mid.webp"    width="900" height="900" alt="" decoding="async">
+    <img class="m-open"   src="assets/img/avatar-open.webp"   width="900" height="900" alt="" decoding="async">
+    <img class="m-blink"  src="assets/img/avatar-blink.webp"  width="900" height="900" alt="" decoding="async">
+  </div>
+
+  <p class="aiym-status" role="status" aria-live="polite"><span class="aiym-dot"></span><span id="aiym-status-text">Готова ответить</span></p>
+
+  <div class="aiym-buttons">
+    <button type="button" class="btn" id="aiym-talk">Поговорить</button>
+    <button type="button" class="btn ghost" id="aiym-interrupt" disabled>Перебить</button>
+    <button type="button" class="btn ghost" id="aiym-end" hidden>Закончить</button>
+  </div>
+
+  <p class="aiym-hint" id="aiym-hint" hidden></p>
+
+  <div class="aiym-log" aria-live="polite" hidden>
+    <p id="aiym-you"><b>Вы:</b> <span id="aiym-q">—</span></p>
+    <p><b>Айым:</b> <span id="aiym-a">—</span></p>
+    <a id="aiym-link" href="#" hidden>Открыть раздел</a>
+  </div>
+
+  <!-- Текстовое поле доступно всегда -->
+  <form class="aiym-form" id="aiym-form" autocomplete="off">
+    <label for="aiym-input" class="aiym-sr">Ваш вопрос Айым</label>
+    <input id="aiym-input" type="text" placeholder="Например: сколько женщин-послов в Казахстане?" maxlength="300">
+    <button class="btn" type="submit">Спросить</button>
+  </form>
+  <p class="aiym-note">Голос в текст переводит служба вашего браузера. Лучше всего работает в Chrome, Edge и Safari.</p>
+</section>
+<section id="seats"><h2>63 посольских кресла, женщины занимают два</h2>
 <p class="lead">Каждое кресло на схеме — один пост главы дипломатической миссии в базе GenDip за 2024 год. Сравните Казахстан с другими странами <a class="ref" href="about.html#src-7" aria-label="Источник 7">[7]</a>.</p>
 <div class="panel"><h3>Кто представляет страну за рубежом</h3><p class="note">Нажмите на страну, и рассадка изменится.</p>
 <div class="table-seats"><svg viewBox="0 0 640 420" role="img"></svg><div>
@@ -28,10 +65,10 @@
 <p>Дипломатия выбрана не случайно. Здесь нет прямого запрета для женщин, работодатель один и правила приёма общие, а результат всё равно резко отличается. Значит, причину стоит искать в устройстве самой работы.</p>
 <p>Остались вопросы? Спросите ИИ-консультанта Айым, она отвечает по источникам сайта.</p><button class="btn" type="button" data-chat>Задать вопрос Айым</button></section></main></div>
 <nav class="next" aria-label="Соседние страницы"><div class="wrap"><span></span><a href="market.html">Дальше: Рынок труда</a></div></nav>
-<footer><div class="wrap"><div><p><strong>Мусабекова Амаль</strong></p><p>Экзаменационный проект по дисциплине «Информационно-коммуникационные технологии» (ИКТ)</p><p>Университет Нархоз, Школа цифровых технологий, 1 курс</p><p>© 2027</p></div><div><p><strong>Исследование</strong></p><a href="market.html">Рынок труда</a><a href="diplomacy.html">Дипломатия</a><a href="about.html#results">Выводы</a></div><div><p><strong>Проверить</strong></p><a href="about.html#sources">Источники</a><a href="media.html">Промпты</a><a href="https://github.com/women-in-diplomacy/women-in-diplomacy.github.io" target="_blank" rel="noopener">Код на GitHub</a></div></div></footer>
+<footer><div class="wrap"><div><p><strong>Мусабекова Амаль, Джайсанбай Ажар</strong></p><p>Экзаменационный проект по дисциплине «Информационно-коммуникационные технологии» (ИКТ)</p><p>Университет Нархоз, Школа цифровых технологий, 1 курс</p><p>© 2027</p></div><div><p><strong>Исследование</strong></p><a href="market.html">Рынок труда</a><a href="diplomacy.html">Дипломатия</a><a href="about.html#results">Выводы</a></div><div><p><strong>Проверить</strong></p><a href="about.html#sources">Источники</a><a href="media.html">Промпты</a><a href="https://github.com/women-in-diplomacy/women-in-diplomacy.github.io" target="_blank" rel="noopener">Код на GitHub</a></div></div></footer>
 <button class="top" type="button" aria-label="Наверх" title="Наверх"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg></button>
 <button class="btn ask" type="button"><img src="assets/img/aiym-s.webp" width="88" height="88" alt=""><span>Спросить Айым</span></button>
 <div class="chat" role="dialog" aria-label="Чат с ИИ-консультантом Айым" hidden><div class="chat-head"><img src="assets/img/aiym-s.webp" width="88" height="88" alt=""><div><b>Айым, ИИ-консультант</b><small id="bot-status" aria-live="polite">Отвечаю по источникам сайта</small></div><button class="icon" id="bot-x" type="button" aria-label="Закрыть чат"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
 <div class="log" aria-live="polite"></div><button class="btn ghost" id="smart" type="button" hidden>Включить нейросеть (120 МБ, лучше по Wi-Fi)</button><div class="sugg"><button type="button">Сколько женщин-послов у Казахстана?</button><button type="button">Почему женщины получают меньше?</button><button type="button">Что такое «жадная работа»?</button><button type="button">Откуда взяты данные?</button></div>
 <form><input id="bot-q" maxlength="300" autocomplete="off" aria-label="Ваш вопрос" placeholder="Ваш вопрос"><button class="btn" type="submit">Спросить</button></form></div>
-<script src="assets/app.js" defer></script></body></html>
+<script src="assets/app.js" defer></script><script src="assets/avatar.js" defer></script></body></html>

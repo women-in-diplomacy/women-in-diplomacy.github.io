@@ -1,0 +1,37 @@
+<!-- ИИ-аватар Айым (пункт 8). Пути к assets считаются от корня сайта -->
+<section id="avatar" class="aiym" aria-labelledby="aiym-title" data-state="idle">
+  <h2 id="aiym-title">Поговорите с Айым голосом</h2>
+  <p class="aiym-lead">ИИ-аватар слушает вопрос, отвечает вслух и снова слушает. Ответы взяты только из материалов проекта.</p>
+
+  <!-- 4 кадра одного размера лежат друг на друге, CSS показывает нужный -->
+  <div class="aiym-face" data-mouth="closed" role="img" aria-label="Нарисованная девушка-консультант Айым">
+    <img class="m-closed" src="assets/img/avatar-closed.webp" width="900" height="900" alt="" decoding="async">
+    <img class="m-mid"    src="assets/img/avatar-mid.webp"    width="900" height="900" alt="" decoding="async">
+    <img class="m-open"   src="assets/img/avatar-open.webp"   width="900" height="900" alt="" decoding="async">
+    <img class="m-blink"  src="assets/img/avatar-blink.webp"  width="900" height="900" alt="" decoding="async">
+  </div>
+
+  <p class="aiym-status" role="status" aria-live="polite"><span class="aiym-dot"></span><span id="aiym-status-text">Готова ответить</span></p>
+
+  <div class="aiym-buttons">
+    <button type="button" class="btn" id="aiym-talk">Поговорить</button>
+    <button type="button" class="btn ghost" id="aiym-interrupt" disabled>Перебить</button>
+    <button type="button" class="btn ghost" id="aiym-end" hidden>Закончить</button>
+  </div>
+
+  <p class="aiym-hint" id="aiym-hint" hidden></p>
+
+  <div class="aiym-log" aria-live="polite" hidden>
+    <p id="aiym-you"><b>Вы:</b> <span id="aiym-q">—</span></p>
+    <p><b>Айым:</b> <span id="aiym-a">—</span></p>
+    <a id="aiym-link" href="#" hidden>Открыть раздел</a>
+  </div>
+
+  <!-- Текстовое поле доступно всегда -->
+  <form class="aiym-form" id="aiym-form" autocomplete="off">
+    <label for="aiym-input" class="aiym-sr">Ваш вопрос Айым</label>
+    <input id="aiym-input" type="text" placeholder="Например: сколько женщин-послов в Казахстане?" maxlength="300">
+    <button class="btn" type="submit">Спросить</button>
+  </form>
+  <p class="aiym-note">Голос в текст переводит служба вашего браузера. Лучше всего работает в Chrome, Edge и Safari.</p>
+</section>
