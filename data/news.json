@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T09:49:54.846Z",
- "scanned": 39,
- "added": 0,
+ "updated": "2026-12-25T09:52:50.214Z",
+ "scanned": 50,
+ "added": 1,
  "items": [
   {
    "date": "2026-12-20",
@@ -58,6 +58,14 @@
    "source": "7kun.kz",
    "theme": "Зарплаты и занятость",
    "score": 87
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Почему мужчины в Казахстане зарабатывают больше женщин",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaTZVVUFmR20teXh1OHVZNnBwY01ub2g2WDFOUTkzOTBYRlVnb1hFamJvNXVxYmxaU3VQOHB2TkhFcTNSc25RMlZpcWtBN00yT3U0OWxTdjcxc0FhTmRhWENMRE91YWhMNUs2VWtiNjV6MWpzSFNDT1dpRjY4aXRaYXdCRHNzX0pDWXM00gGQAUFVX3lxTE04NXJDaGs1clBVSlAxMlVnVjFsazdvQXdSM3pPRGU4WEUyaHViMW42ZV9BV01HZmU5Mk85OTZnUUZhYWpvb1VlUWJjNEs1bHpoZlRnYUpGT2thZnFsM1hjWGtCVnpSNTJOWU84eThjTzFybTZnbDdEb0Y3OGJka003eVFsLUxXbW5lR2Z0Y3Y4Zg?oc=5",
+   "source": "ru.arasha.kz",
+   "theme": "Зарплаты и занятость",
+   "score": 85
   },
   {
    "date": "2026-12-10",
