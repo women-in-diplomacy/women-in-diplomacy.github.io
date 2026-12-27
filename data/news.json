@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-26T09:25:37.646Z",
- "scanned": 47,
- "added": 0,
+ "updated": "2026-12-27T09:48:24.136Z",
+ "scanned": 48,
+ "added": 1,
  "items": [
   {
    "date": "2026-12-20",
@@ -218,6 +218,14 @@
    "source": "OTYRAR",
    "theme": "Женщины во власти",
    "score": 87
+  },
+  {
+   "date": "2026-11-04",
+   "title": "Гендерный разрыв в Казахстане: какие рабочие отрасли не соблюдают никакого полового равенства",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9taDVVWFg5ODFKbk43d3JoM21VeUZQby12Rl96a1h5bk9nVUNuSXlpVjVfUS1jYlB2OE95Z2RzV2ZJLUdlb3lHTC1xODJFYm1oRERUUHl5bkNOTFpDNWY2ODgzYm1DUGFpb2pmRjVUNlZ4eWtFcVE?oc=5",
+   "source": "Правда.Ру",
+   "theme": "Зарплаты и занятость",
+   "score": 88
   },
   {
    "date": "2026-10-30",
