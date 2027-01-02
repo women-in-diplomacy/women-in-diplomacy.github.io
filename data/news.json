@@ -1,8 +1,24 @@
 {
- "updated": "2027-01-01T10:41:03.993Z",
- "scanned": 25,
- "added": 0,
+ "updated": "2027-01-02T09:53:34.326Z",
+ "scanned": 49,
+ "added": 2,
  "items": [
+  {
+   "date": "2026-12-31",
+   "title": "Why Women in Central Asia Still Earn Less Than Men",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aeXMyX1BFbmZ1a01DX1hpWW5BQmNEVjBCUWxaWkQ4Y1huZkEwbjBkWEpVSkF0WkJPVE44V2hnbkt3b3ptZlozaGtGMWdLdFhOSVF6bjFzRTlPQnE0ZjlBY1VqeGl4Vm5CSzJucXM4Z0YxbVp4cnhybjZ1bw?oc=5",
+   "source": "The Times Of Central Asia",
+   "theme": "Зарплаты и занятость",
+   "score": 84
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Women earn a quarter less than men in Central Asia and Russia",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HVUszaDVlU3JwNUFseXBhTHlXZ1lDbmtQYnE4VW9fdjVWTURPWXBlNkNLaW80S1JRakJnbk9sTHdySzVUVHF6dXhFUkE2Vk5ZOE5NM3hnMVpSMGo0U2pXRmlVRVdRUFZ0eDFrM1ZCOE02czMxR0l3?oc=5",
+   "source": "Economist.kg",
+   "theme": "Зарплаты и занятость",
+   "score": 86
+  },
   {
    "date": "2026-12-20",
    "title": "Two ‘Saudi diplomats’ fled UK after rape allegations by women in London",
